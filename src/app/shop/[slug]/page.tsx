@@ -1,4 +1,5 @@
 'use client';
+export const dynamic = 'force-dynamic';
 import { useEffect, useState, useCallback, useRef } from 'react';
 import { shops, products, orders } from '@/lib/api';
 import { Shop, Product } from '@/types';
@@ -100,6 +101,7 @@ export default function ShopPage({ params }: { params: { slug: string } }) {
       setOrderOk(true); setCart([]); setCheckoutOpen(false);
     } finally { setOrdering(false); }
   };
+
 
   const imgUrl = (s: string) => (!s || s.startsWith('http') || s.startsWith('data:')) ? s : API + s;
   const filtered = prods.filter(p => p.name.toLowerCase().includes(search.toLowerCase()));

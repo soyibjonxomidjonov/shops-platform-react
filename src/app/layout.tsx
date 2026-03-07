@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
-
+export const dynamicParams = true; // Bu global miqyosda dinamik parametrlarga ruxsat beradi
 export const metadata: Metadata = {
   title: 'Soyibjon Shops',
   description: "O'z do'koningizni onlayn oching",
