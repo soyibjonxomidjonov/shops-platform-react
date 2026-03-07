@@ -93,7 +93,7 @@ export default function ShopPage({ params }: { params: { slug: string } }) {
     try {
       await orders.create({
         ...form, shop: shop.id,
-        items_json: cart.map(i => ({ product_id: i.product.id, product_name: i.product.name,
+        items_json: cart.map(i => ({ product_id: i.product.id, product_name: i.product.name, price: i.product.price,
             quantity: i.qty, item_total: Number(i.product.price) * i.qty, unity: i.product.unity })),
         total_price: Math.round(total), status: 'yangi',
       });
